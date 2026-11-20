@@ -1,23 +1,27 @@
 class Solution:
-    def minEatingSpeed(self, piles: List[int], h: int) -> int:
-        # k's range 1 - max(piles)
-        # and the condition look like x x x x o o o o and we want to find the leftmost o that is minimum one
-        # binary seach
-        # time complexity o(len(piles) * log(max(piles)))
-
-        def can_eat(k):
-            return sum(math.ceil(p / k) for p in piles) <= h
-
+    def minEatingSpeed(self, piles: list[int], h: int) -> int:
+        # 1 2 3 4 5
+        # x x x o o
+        #.    r l  
         left = 1
         right = max(piles)
 
-        while left <= right:
-            k = (left + right) // 2
+        def can_finish(k):
+            hours = 0
+            for p in piles:
+                hours += ceil(p / k)
 
-            if can_eat(k):
-                right = k - 1
+            return hours <= h
+
+        while left <= right:
+            mid = (left + right) // 2
+
+            if can_finish(mid):
+                right = mid - 1
             else:
-                left = k + 1
-        
+                left = mid + 1
+
         return left
+
+
         
