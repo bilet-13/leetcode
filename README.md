@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bilet-13/leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1879-minimum-xor-sum-of-two-arrays](https://github.com/bilet-13/leetcode/tree/main/1879-minimum-xor-sum-of-two-arrays/) | Hard |
 | [2305-fair-distribution-of-cookies](https://github.com/bilet-13/leetcode/tree/main/2305-fair-distribution-of-cookies/) | Medium |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/bilet-13/leetcode/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [2707-extra-characters-in-a-string](https://github.com/bilet-13/leetcode/tree/main/2707-extra-characters-in-a-string/) | Medium |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/bilet-13/leetcode/tree/main/3434-maximum-frequency-after-subarray-operation/) | Medium |
 ## Two Pointers
@@ -244,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0767-reorganize-string](https://github.com/bilet-13/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/bilet-13/leetcode/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0997-find-the-town-judge](https://github.com/bilet-13/leetcode/tree/main/0997-find-the-town-judge/) | Easy |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/bilet-13/leetcode/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 | [2707-extra-characters-in-a-string](https://github.com/bilet-13/leetcode/tree/main/2707-extra-characters-in-a-string/) | Medium |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/bilet-13/leetcode/tree/main/3434-maximum-frequency-after-subarray-operation/) | Medium |
 ## Graph
@@ -472,6 +474,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0767-reorganize-string](https://github.com/bilet-13/leetcode/tree/main/0767-reorganize-string/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/bilet-13/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2379-maximum-total-importance-of-roads](https://github.com/bilet-13/leetcode/tree/master/2379-maximum-total-importance-of-roads) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/bilet-13/leetcode/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -586,6 +589,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1046-last-stone-weight](https://github.com/bilet-13/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1631-path-with-minimum-effort](https://github.com/bilet-13/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2379-maximum-total-importance-of-roads](https://github.com/bilet-13/leetcode/tree/master/2379-maximum-total-importance-of-roads) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/bilet-13/leetcode/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -618,6 +622,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/bilet-13/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/bilet-13/leetcode/tree/master/0068-text-justification) |
 | [0289-game-of-life](https://github.com/bilet-13/leetcode/tree/master/0289-game-of-life) |
+| [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/bilet-13/leetcode/tree/main/2593-find-score-of-an-array-after-marking-all-elements/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
