@@ -1,34 +1,29 @@
 class Solution:
-    def longestSubarray(self, nums: List[int], limit: int) -> int:
-        # num[i] is positvee 
-        # so just to make sure the difference between max and min <= limit
-        # use two queue to find max and min for the subarry
+    def longestSubarray(self, nums: list[int], limit: int) -> int:
+        maxs = deque()
+        mins = deque()
+        result = -float("inf")
+        start = 0
 
-        min_queue = deque()
-        max_queue = deque()
-        result = 1
-        left = 0
+        for i, v in enumerate(nums):
+            while maxs and nums[maxs[-1]] <= v:
+                maxs.pop()
+            maxs.append(i)
 
-        for right in range(len(nums)):
-            num = nums[right]
+            while mins and nums[mins[-1]] >= v:
+                mins.pop()
+            mins.append(i)
 
-            while min_queue and nums[min_queue[-1]] >= num:
-                min_queue.pop()
-            min_queue.append(right)
-
-            while max_queue and nums[max_queue[-1]] <= num:
-                max_queue.pop()
-            max_queue.append(right)
-
-            while left <= right and nums[max_queue[0]] - nums[min_queue[0]] > limit:
-                left += 1
-                while max_queue and max_queue[0] < left:
-                    max_queue.popleft()
-                while min_queue and min_queue[0] < left:
-                    min_queue.popleft()
-            
-            result = max(result, right - left + 1)
+            while mins and maxs and (nums[maxs[0]] - nums[mins[0]]) > limit:
+                start = min(maxs[0], mins[0]) + 1
+                while maxs and maxs[0] < start:
+                    maxs.popleft()
+                while mins and mins[0] < start:
+                    mins.popleft()
+            result = max(result, i - start + 1)
 
         return result
+
+
 
         
