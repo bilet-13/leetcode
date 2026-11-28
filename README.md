@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/bilet-13/leetcode/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/bilet-13/leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/bilet-13/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [2938-separate-black-and-white-balls](https://github.com/bilet-13/leetcode/tree/main/2938-separate-black-and-white-balls/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -297,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/bilet-13/leetcode/tree/main/1239-maximum-length-of-a-concatenated-string-with-unique-characters/) | Medium |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/bilet-13/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [2707-extra-characters-in-a-string](https://github.com/bilet-13/leetcode/tree/main/2707-extra-characters-in-a-string/) | Medium |
+| [2938-separate-black-and-white-balls](https://github.com/bilet-13/leetcode/tree/main/2938-separate-black-and-white-balls/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -569,6 +571,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0860-lemonade-change](https://github.com/bilet-13/leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/bilet-13/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [2379-maximum-total-importance-of-roads](https://github.com/bilet-13/leetcode/tree/master/2379-maximum-total-importance-of-roads) |
+| [2938-separate-black-and-white-balls](https://github.com/bilet-13/leetcode/tree/main/2938-separate-black-and-white-balls/) | Medium |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/bilet-13/leetcode/tree/main/3434-maximum-frequency-after-subarray-operation/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
