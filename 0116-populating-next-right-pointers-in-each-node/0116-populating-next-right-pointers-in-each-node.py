@@ -13,27 +13,16 @@ class Solution:
         # level order traverse
         if not root:
             return
-        queue = deque()
-        queue.append(root)
-
-        while queue:
-            level_len = len(queue)
-            prev = None
-            for _ in range(level_len):
-                node = queue.popleft()
-
-                if node.left:
-                    queue.append(node.left)
-                if node.right:
-                    queue.append(node.right)
-
-                if prev:
-                    prev.next = node
-                prev = node
         
+        leftmost = root
+        while leftmost.left:
+            node = leftmost
+            while  node:
+                node.left.next = node.right
+                if node.next:  
+                    node.right.next = node.next.left
+                node = node.next
+            leftmost = leftmost.left
+
         return root
-
-
-
-
-        
+            
