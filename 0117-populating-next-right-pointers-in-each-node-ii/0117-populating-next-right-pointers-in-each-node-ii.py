@@ -10,33 +10,28 @@ class Node:
 
 class Solution:
     def connect(self, root: 'Node') -> 'Node':
-        if not root:
-            return root
-        next_row_head = None
-        next_prev = None
-        cur = root
-
+        cur = root                
         while cur:
-            while cur:
-                if cur.left:
-                    if next_prev:
-                        next_prev.next = cur.left
-                    else:
-                        next_row_head = cur.left
-                    next_prev = cur.left
-
-                if cur.right:
-                    if next_prev:
-                        next_prev.next = cur.right
-                    else:
-                        next_row_head = cur.right
-                    next_prev = cur.right
-                cur = cur.next
-
-            cur = next_row_head
-            next_row_head = None
-            next_prev = None
-                        
-
+            # 準備串下一層
+            tail = Node()
+            leftmost = None
+            # 沿著 cur 這一層的 next 往右走
+            node = cur
+            while node:
+                # 看 node.left、node.right，非 None 就串到下一層後面
+                ...
+                if node.left:
+                    if leftmost is None:
+                        leftmost = node.left
+                    tail.next = node.left
+                    tail = tail.next
+                if node.right:
+                    if leftmost is None:
+                        leftmost = node.right
+                    tail.next = node.right
+                    tail = tail.next
+                node = node.next
+            # 換到下一層的起點
+            cur = leftmost
+        
         return root
-
