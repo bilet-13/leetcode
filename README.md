@@ -157,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/bilet-13/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/bilet-13/leetcode/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0695-max-area-of-island](https://github.com/bilet-13/leetcode/tree/main/0695-max-area-of-island/) | Medium |
+| [0872-leaf-similar-trees](https://github.com/bilet-13/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1462-course-schedule-iv](https://github.com/bilet-13/leetcode/tree/main/1462-course-schedule-iv/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/bilet-13/leetcode/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Breadth-First Search
@@ -354,6 +355,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0700-search-in-a-binary-search-tree](https://github.com/bilet-13/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bilet-13/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0772-construct-quad-tree](https://github.com/bilet-13/leetcode/tree/master/0772-construct-quad-tree) |
+| [0872-leaf-similar-trees](https://github.com/bilet-13/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -377,6 +379,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0530-minimum-absolute-difference-in-bst](https://github.com/bilet-13/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/bilet-13/leetcode/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/bilet-13/leetcode/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0872-leaf-similar-trees](https://github.com/bilet-13/leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
