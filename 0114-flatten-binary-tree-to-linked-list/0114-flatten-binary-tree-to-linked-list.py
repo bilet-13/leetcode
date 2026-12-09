@@ -6,18 +6,20 @@
 #         self.right = right
 class Solution:
     def flatten(self, root: TreeNode | None) -> None:
-        if not root:
-            return
-
-        self.flatten(root.left)    # 左邊先攤平
-        self.flatten(root.right)   # 右邊先攤平
-
-        right = root.right         # 1. 記住右邊那條
-        root.right = root.left     # 2. 左邊那條搬到右邊
-        root.left = None
-
-        tail = root                # 3. 找到尾巴
-        while tail.right:
-            tail = tail.right
-        tail.right = right         
         
+        cur = root
+        while cur:
+            if not cur.left:
+                cur = cur.right
+                continue
+            
+            pre = cur.left
+            while pre.right:
+                pre = pre.right
+            
+            pre.right = cur.right
+            cur.right = cur.left
+            cur.left = None
+            cur = cur.right
+
+
