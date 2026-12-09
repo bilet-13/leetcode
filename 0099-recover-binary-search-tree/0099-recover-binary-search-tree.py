@@ -19,9 +19,7 @@ class Solution:
                 if prev and prev.val > cur.val:
                     if first is None:
                         first = prev
-                        second = cur
-                    else:
-                        second = cur
+                    second = cur
                 prev = cur
                 cur = cur.right
             else:
@@ -36,9 +34,7 @@ class Solution:
                     if prev and prev.val > cur.val:
                         if first is None:
                             first = prev
-                            second = cur
-                        else:
-                            second = cur
+                        second = cur
                     pre.right = None
                     prev = cur
                     cur = cur.right
