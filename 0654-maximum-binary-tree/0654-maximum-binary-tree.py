@@ -6,24 +6,26 @@
 #         self.right = right
 class Solution:
     def constructMaximumBinaryTree(self, nums: list[int]) -> TreeNode | None:
+        
+        stack = []
 
-        def build(nums, l, r):
-            if l > r:
-                return None
+        for num in nums:
+            node = TreeNode(val=num)
             
-            max_num = -1
-            max_idx = -1
-            for i in range(l, r + 1):
-                if nums[i] > max_num:
-                    max_num = nums[i]
-                    max_idx = i
+            last = None
+            while stack and stack[-1].val < num:
+                last = stack.pop()
 
-            node = TreeNode(val=max_num)
-            node.left = build(nums, l, max_idx - 1)
-            node.right = build(nums, max_idx + 1, r)
+            if last:
+                node.left = last
 
-            return node
+            if stack:
+                stack[-1].right = node
+            stack.append(node)
 
-        return build(nums, 0, len(nums) - 1)
+        return stack[0]
+                
+
+      
 
         
