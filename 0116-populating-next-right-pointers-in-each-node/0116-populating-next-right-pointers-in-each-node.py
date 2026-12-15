@@ -16,16 +16,18 @@ class Solution:
         
        
         node = root
-        while node.left:
+        while node:
             cur = node
             dummy = Node()
             tail = dummy
             while cur:
-                tail.next = cur.left
-                tail = tail.next
+                if cur.left:
+                    tail.next = cur.left
+                    tail = tail.next
 
-                tail.next = cur.right
-                tail = tail.next
+                if cur.right:
+                    tail.next = cur.right
+                    tail = tail.next
 
                 cur = cur.next
             node = dummy.next
