@@ -6,21 +6,16 @@
 #         self.right = right
 class Solution:
     def maxDepth(self, root: TreeNode | None) -> int:
-        result = 0
-        depth = 0
 
         def findDepth(node):
-            nonlocal depth
-            nonlocal result
             if node is None:
-                return
-            depth += 1
-            result = max(result, depth)
+                return 0
+            
+            l = findDepth(node.left)
+            r = findDepth(node.right)
 
-            findDepth(node.left)
-            findDepth(node.right)
-            depth -= 1
+            return max(l, r) + 1
+
         
-        findDepth(root)
-        return result
+        return findDepth(root)
         
