@@ -14,15 +14,24 @@ class Solution:
         if not root:
             return
         
-        leftmost = root
-        while leftmost.left:
-            node = leftmost
-            while  node:
-                node.left.next = node.right
-                if node.next:  
-                    node.right.next = node.next.left
-                node = node.next
-            leftmost = leftmost.left
+       
+        node = root
+        while node.left:
+            cur = node
+            dummy = Node()
+            tail = dummy
+            while cur:
+                tail.next = cur.left
+                tail = tail.next
+
+                tail.next = cur.right
+                tail = tail.next
+
+                cur = cur.next
+            node = dummy.next
+            dummy.next = None
 
         return root
+                
+
             
